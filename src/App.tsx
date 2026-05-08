@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Result from './pages/Result';
+import SavedTrips from './pages/SavedTrips';
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/result" element={<Result />} />
+            <Route path="/saved" element={<SavedTrips />} />
           </Routes>
         </main>
         <Footer />
